@@ -1,1 +1,1 @@
-console.log('Node SSH demo is running.');
+console.log('Node SSH demo updated and ready for GitHub over SSH.');
